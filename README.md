@@ -1,76 +1,126 @@
-# Hi 👋, I'm Vedant C Saparia
-### A passionate MERN Developer from India 🇮🇳
 
----
+<h1 align="center">Hi 👋, I'm Vedant C Saparia</h1>
 
-### 👨‍💻 About Me
+<h3 align="center">
+Full Stack Developer | Cloud & DevOps Enthusiast
+</h3>
 
-Hey there! I'm **Vedant C Saparia**, a passionate **Full-Stack Developer** from 🇮🇳 India who loves building clean and scalable web applications. I'm deeply into the **MERN stack** and always exploring new technologies to level up.
-
-- 🌱 Currently sharpening my **DSA** skills via **Udemy**
-- ⚙️ Tech I enjoy working with: `React`, `Node.js`, `Express`, `MongoDB`, `TypeScript`
-- 🧠 I love solving problems and bringing ideas to life through code
-- 🛠️ Constantly improving and learning one commit at a time!
-- 📬 Reach out to me at: **vedantsaparia@gmail.com**
-
-> *"Code is like humor. When you have to explain it, it’s bad."*
-
----
-
-### 🌍 Connect with me
-
-<p>
-  <a href="www.linkedin.com/in/vedant-saparia1130" target="_blank"><img alt="LinkedIn" src="https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=Linkedin&logoColor=white" /></a>
-<!--   <a href="mailto:vedantsaparia@gmail.com"><img alt="Gmail" src="https://img.shields.io/badge/-Gmail-red?style=flat-square&logo=gmail&logoColor=white" /></a>
-  <a href="https://twitter.com/yourhandle" target="_blank"><img alt="Twitter" src="https://img.shields.io/badge/-Twitter-1DA1F2?style=flat-square&logo=twitter&logoColor=white" /></a> -->
+<p align="center">
+Building real-world applications, exploring cloud technologies,
+and turning ideas into practical solutions.
 </p>
 
 ---
 
-### 🧩 Featured Projects
+## 👨‍💻 About Me
 
-- 💱 [Currency-Converter](https://github.com/Vedant1130/Currency-Converter) — React + API integration  
+Hey! I'm **Vedant C Saparia**, an MCA student at
+MIT-WPU, Pune, with a passion for software development
+and emerging technologies.
+
+- 🎓 Pursuing Master of Computer Applications (MCA)
+- 💻 Interested in Full Stack Development
+- ☁️ Exploring Cloud Computing and DevOps
+- 🚀 Building practical web and mobile applications
+- 🧠 Interested in problem-solving and continuous learning
+- 🤝 Open to internship and collaboration opportunities
 
 ---
 
-### 💡 Fun Facts
+## 🛠️ Languages & Technologies
 
-- 🧠 I break down tough coding problems like puzzles 🧩
-- ☕ Code + Coffee = Infinite productivity
-- 🧵 My variable names have meaning... sometimes
-- 🎯 Currently on a mission to build 100 projects in 2025!
-
----
-
-### 🧰 Languages & Tools
-
+### Programming Languages
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,express,mongodb,mysql,tailwind,bootstrap,git,angular" />
+<img src="https://skillicons.dev/icons?i=js,ts,java,python" />
+</p>
+
+### Frontend Development
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,bootstrap" />
+</p>
+
+### Backend Development
+<p>
+<img src="https://skillicons.dev/icons?i=nodejs,express,django" />
+</p>
+
+### Databases
+<p>
+<img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql" />
+</p>
+
+### Tools & Platforms
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,linux" />
 </p>
 
 ---
 
-### 🏆 GitHub Trophies
+## 🚀 Featured Projects
 
-![Trophies](https://github-profile-trophy.vercel.app/?username=vedant1130&theme=darkhub&margin-w=10&margin-h=10)
+### ☁️ CloudSleuth AI
+Cloud Cost Monitoring and Optimisation Dashboard.
+
+**Tech Stack:** React, Vite, Tailwind CSS, Node.js,
+Express, MongoDB.
+
+### 🍽️ Restaurant OS
+An all-in-one Restaurant Management SaaS Platform.
+
+**Tech Stack:** React, Node.js, MongoDB, pnpm.
+
+### 💸 SplitSmart
+A group expense splitting application.
+
+**Tech Stack:** Flutter, Node.js, PostgreSQL.
+
+### 🏡 StayEasy
+A full-stack accommodation booking platform.
+
+**Tech Stack:** React, Django REST Framework.
+
+### 🔐 VulnScan Pro
+A web application vulnerability scanning platform.
+
+**Tech Stack:** React, Java, MySQL.
 
 ---
 
-### 📊 GitHub Stats
+## 📊 GitHub Statistics
 
-<table>
-  <tr>
-    <td>
-      <img src="https://github-readme-stats.vercel.app/api?username=vedant1130&show_icons=true&locale=en" />
-    </td>
-    <td>
-      <img src="https://github-readme-stats.vercel.app/api/top-langs?username=vedant1130&layout=compact&show_icons=true&locale=en" />
-    </td>
-  </tr>
-</table>
+<p align="center">
+<img width="49%"
+src="https://github-readme-stats.vercel.app/api?username=Vedant1130&show_icons=true&theme=tokyonight&hide_border=true" />
+
+<img width="49%"
+src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vedant1130&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
 
 ---
 
-### 🔥 Contribution Graph
+## 🔥 Contribution Activity
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=vedant1130&theme=react-dark" />
+<p align="center">
+<img width="95%"
+src="https://github-readme-activity-graph.vercel.app/graph?username=Vedant1130&theme=tokyo-night&hide_border=true" />
+</p>
+
+---
+
+## 🤝 Connect With Me
+
+<p align="left">
+<a href="https://www.linkedin.com/in/vedant-saparia1130/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+</a>
+
+<a href="mailto:vedantsaparia@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail" />
+</a>
+</p>
+
+---
+
+<p align="center">
+<i>Always learning. Always building. Always improving. 🚀</i>
+</p>
